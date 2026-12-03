@@ -1,57 +1,29 @@
-# ☾ Death City After Dark
+# Death City After Dark
 
-### A Soul Eater-inspired AO3 Site Skin
+A Soul Eater-inspired dark mode site skin for AO3.
 
-## ✦ Features
+## CSS Files
 
-- Custom Death City skyline header and footer
-- Purple-to-black scrolling background
-- Glowing blue soul lights
-- Corrupted red souls for major archive warnings
-- Shinigami-inspired details
-- Death the Kid's signature stripes
-- Kishin-inspired warning icons
-- Soul wavelength chapter dividers
-- Crescent moon decorations
-- Laughing Sun kudos icon
-- Stein-inspired stitched comment boxes
-- Medusa-inspired navigation arrows
-- Hidden Excalibur Easter egg
-- Customized dashboard and filters
-- Dedicated mobile compatibility patch
+- [Main Skin](death-city-after-dark.css)
+- [Mobile Patch](mobile-patch.css)
 
-## ✦ Installation
+## Installation
 
-This skin consists of two separate CSS files:
+1. Log into AO3.
+2. Go to Dashboard > Skins > Create Site Skin.
+3. Give your skin a unique title.
+4. Copy the CSS from the Main Skin file into the CSS box.
+5. Submit the skin.
+6. Create a second site skin for the Mobile Patch.
+7. Paste the Mobile Patch CSS into the CSS box.
+8. Under Advanced, select "only screen and (max-width: 42em)" as the media setting.
+9. Under Parent Skins, add the main skin.
+10. Submit and select Use on the mobile patch skin.
 
-| File | Purpose |
-| --- | --- |
-| [Main Skin](death-city-after-dark.css) | Complete site design |
-| [Mobile Patch](mobile-patch.css) | Adjustments for smaller screens |
+The main skin provides the overall design, while the mobile patch adjusts the layout for smaller screens.
 
-Both files are recommended for the complete experience.
+## Credits
 
-Detailed installation instructions coming soon.
+Inspired by Soul Eater by Atsushi Ohkubo.
 
-## ✦ Compatibility
-
-- Desktop browsers
-- Mobile browsers
-- AO3's built-in site skin system
-- No browser extensions required
-
-## ✦ Credits
-
-Inspired by Soul Eater, created by Atsushi Ohkubo.
-
-This is an unofficial, fan-made project and is not affiliated with Archive of Our Own or the creators of Soul Eater.
-
-## ✦ Version
-
-**v1.0.0 — Initial Release 
-
----
-
-*A sound soul dwells within a sound mind and a sound body.*
-
-☾ Created by sovyxskins
+Unofficial fan-made AO3 site skin.
